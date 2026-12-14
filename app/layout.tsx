@@ -5,7 +5,7 @@ import { base } from './seo';
 export const metadata: Metadata = {
   metadataBase: new URL(base),
   title: {
-    default: 'Rozell | Crêperie restaurant vue mer à Trégastel',
+    default: 'Rozell | Crêperie Rozell Trégastel',
     template: '%s | Rozell',
   },
   description:

@@ -1,0 +1,327 @@
+{
+  "Galettes": [
+    [
+      "La Complète",
+      "9,20",
+      "Jambon, œuf, emmental"
+    ],
+    [
+      "La Super-Complète",
+      "9,90",
+      "Jambon, champignons à la crème, œuf, emmental"
+    ],
+    [
+      "La Complète Chorizo",
+      "9,50",
+      "Chorizo, œuf, emmental"
+    ],
+    [
+      "L’Argoat",
+      "12,50",
+      "Fondue de poireaux, aubergines, champignons à la crème, oignons frits"
+    ],
+    [
+      "La Granit",
+      "13,90",
+      "Chèvre, lard, fondue de poireaux, parmesan"
+    ],
+    [
+      "La Presque-Île",
+      "13,90",
+      "Bœuf haché, emmental, aubergines, oignons confits"
+    ],
+    [
+      "La Trega",
+      "12,90",
+      "Chèvre frais, emmental, miel, parmesan, noix"
+    ],
+    [
+      "La Ploum",
+      "14,90",
+      "Saucisse de Bretagne, emmental, pommes fondantes, oignons confits"
+    ],
+    [
+      "L’Originale",
+      "13,50",
+      "Bœuf haché, œuf, cheddar, oignons confits"
+    ],
+    [
+      "La Rustique",
+      "15,50",
+      "Andouille, œuf, emmental, oignons confits, pommes fondantes"
+    ],
+    [
+      "La Parfaite",
+      "15,90",
+      "Jambon cru, œuf, emmental, champignons, huile de truffe, parmesan"
+    ],
+    [
+      "L’Italienne",
+      "15,20",
+      "Burrata, jambon de pays, tomates cerises, pesto, parmesan"
+    ],
+    [
+      "La Guéméné",
+      "14,90",
+      "Andouille, œuf, emmental, oignons confits, moutarde"
+    ],
+    [
+      "La Grève Rose",
+      "15,50",
+      "Gravlax de saumon, fondue de poireaux, noix, citron"
+    ],
+    [
+      "La Fondante",
+      "15,90",
+      "Lieu, épinards à la crème, oignons frits, citron"
+    ],
+    [
+      "L’Écumes",
+      "15,90",
+      "Gravlax de saumon, crème fouettée à l’aneth, tomates cerises, citron"
+    ],
+    [
+      "La 7 Îles",
+      "17,20",
+      "Saint-Jacques snackées, épinards à la crème, citron"
+    ],
+    [
+      "La Bréhatine",
+      "17,20",
+      "Saint-Jacques snackées, fondue de poireaux, crème de citron"
+    ]
+  ],
+  "Crêpes": [
+    [
+      "Beurre",
+      "3,00"
+    ],
+    [
+      "Beurre sucre",
+      "3,50"
+    ],
+    [
+      "Sucre citron",
+      "3,50"
+    ],
+    [
+      "Chocolat maison",
+      "5,00"
+    ],
+    [
+      "Nutella",
+      "5,50"
+    ],
+    [
+      "Miel",
+      "5,00"
+    ],
+    [
+      "Confiture",
+      "5,00"
+    ],
+    [
+      "Caramel beurre salé maison",
+      "5,50"
+    ],
+    [
+      "Praliné",
+      "6,00"
+    ],
+    [
+      "Coco Choco",
+      "6,50"
+    ],
+    [
+      "Sirop d’érable",
+      "5,50"
+    ],
+    [
+      "Crème de marron",
+      "5,50"
+    ],
+    [
+      "Amande chocolat",
+      "6,50"
+    ],
+    [
+      "La Beurre Sucre gourmande",
+      "7,90"
+    ],
+    [
+      "La Choco gourmande",
+      "8,90"
+    ],
+    [
+      "La Cara gourmande",
+      "8,90"
+    ],
+    [
+      "La Praliné gourmande",
+      "8,90"
+    ],
+    [
+      "La Nutt gourmande",
+      "8,90"
+    ],
+    [
+      "L’Abricotine",
+      "8,90"
+    ],
+    [
+      "La Choco-Cara",
+      "8,90"
+    ],
+    [
+      "La Tatin",
+      "9,50"
+    ],
+    [
+      "La Red Intense",
+      "9,20"
+    ],
+    [
+      "L’Automnale",
+      "9,20"
+    ],
+    [
+      "La Crumble",
+      "8,90"
+    ],
+    [
+      "La Cara-Crousty",
+      "9,20"
+    ],
+    [
+      "La Québécoise",
+      "8,90"
+    ],
+    [
+      "La Rozell-Noisettes",
+      "9,50"
+    ],
+    [
+      "La Choco Banane",
+      "9,20"
+    ],
+    [
+      "La Cara-Noisette",
+      "9,20"
+    ],
+    [
+      "Flambées (Armagnac, Grand Marnier, Calvados)",
+      "8,20"
+    ]
+  ],
+  "Plats & partage": [
+    [
+      "Chèvre miel",
+      "9,50",
+      "Amuse-galette à partager"
+    ],
+    [
+      "Fromage frais, gravlax de saumon",
+      "11,50",
+      "Amuse-galette à partager"
+    ],
+    [
+      "La Rozell",
+      "14,90",
+      "Salade, burrata, jambon de pays, tomates cerises, croustillant de blé noir, pesto"
+    ],
+    [
+      "Le Burger de l’Ouest",
+      "16,20",
+      "Pain brioché, bœuf, lard grillé, cheddar, oignons frits, frites fraîches, salade"
+    ]
+  ],
+  "Moules-frites": [
+    [
+      "Marinière",
+      "15,90",
+      "De mai à octobre"
+    ],
+    [
+      "Crème",
+      "16,90"
+    ],
+    [
+      "Curry",
+      "17,90"
+    ],
+    [
+      "Chorizo",
+      "17,90"
+    ],
+    [
+      "Bleu d’Auvergne",
+      "18,90"
+    ]
+  ],
+  "Glaces": [
+    [
+      "1 boule",
+      "3,00"
+    ],
+    [
+      "2 boules",
+      "5,00"
+    ],
+    [
+      "3 boules",
+      "7,50"
+    ],
+    [
+      "Café liégeois",
+      "8,90"
+    ],
+    [
+      "Chocolat liégeois",
+      "8,90"
+    ],
+    [
+      "Caramel liégeois",
+      "8,90"
+    ],
+    [
+      "Dame blanche",
+      "8,90"
+    ],
+    [
+      "La Roz",
+      "9,20"
+    ],
+    [
+      "L’Aurore",
+      "9,20"
+    ],
+    [
+      "La Tropicale",
+      "9,20"
+    ],
+    [
+      "La Locale",
+      "9,90"
+    ],
+    [
+      "La Craquante",
+      "9,90"
+    ],
+    [
+      "Le Goûter Rozell",
+      "9,90"
+    ]
+  ],
+  "Formules": [
+    [
+      "Junior (moins de 12 ans)",
+      "10,90",
+      "Plat, dessert et boisson au choix selon la carte"
+    ],
+    [
+      "Formule du midi",
+      "19,90",
+      "Du lundi au vendredi hors jours fériés. Plat et dessert au choix selon la carte."
+    ]
+  ]
+}

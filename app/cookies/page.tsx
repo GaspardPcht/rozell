@@ -1,0 +1,3 @@
+import ContentPage from "../content-page"; import {seo,booking,privateEvents} from "../seo";
+export const metadata=seo("Cookies et traceurs","Informations sur les traceurs du site.","/cookies",true);
+export default function Page(){return <ContentPage title={"Cookies et traceurs"} ><p>Cette version du site ne comporte aucun outil publicitaire ou de mesure d’audience ajouté. Les liens Zenchef et Google Maps ouvrent des services externes soumis à leurs propres politiques.</p><p>Les traceurs éventuellement ajoutés par l’hébergement doivent être vérifiés avant publication. Tout traceur non exempté nécessite un consentement préalable.</p><a href="/confidentialite">Politique de confidentialité</a></ContentPage>}

@@ -1,0 +1,2 @@
+import type {MetadataRoute} from "next"; import {base} from "./seo";
+export default function sitemap():MetadataRoute.Sitemap{return ["/","/la-carte","/restaurant-vue-mer","/privatisation","/contact"].map(path=>({url:base+path}));}

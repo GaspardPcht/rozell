@@ -1,7 +1,7 @@
 import Home from './home';
 import { seo, base } from './seo';
 export const metadata = seo(
-  'Crêperie restaurant vue mer à Trégastel',
+  'Crêperie Restaurant Rozell Trégastel',
   'Découvrez Rozell au Coz-Pors : galettes bretonnes, crêpes gourmandes, terrasse face à la mer et réservation en ligne sur la Côte de Granit Rose.',
   '/',
 );

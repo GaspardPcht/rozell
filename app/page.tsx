@@ -12,7 +12,7 @@ const restaurant = {
   name: 'Rozell',
   url: base,
   image: [base + '/terrasse.webp', base + '/crepe.webp', base + '/facade.webp'],
-  telephone: '+33608774785',
+  telephone: '+33296467358',
   email: 'gestion@creperie-rozell.fr',
   address: {
     '@type': 'PostalAddress',
